@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 118" fill="none">
+  <title>Texas Burger</title>
+  <g stroke="#1b110d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A smiling burger in a tilted ten-gallon hat -->
+    <path d="M16 87Q13 111 33 112Q62 115 88 112Q108 111 104 86Z" fill="#ff7217"/>
+    <rect x="10" y="77" width="100" height="22" rx="11" fill="#6c2a15"/>
+    <path d="M16 71L11 83Q19 89 35 85L47 91L69 84L84 94L108 80L100 69Z" fill="#ffb331"/>
+    <path d="M60 26C32 26 15 43 12 70Q11 81 24 80H96Q109 80 108 70C105 41 86 26 60 26Z" fill="#ffe5ae"/>
+    <g transform="rotate(-7 60 56)">
+      <ellipse cx="46" cy="56" rx="4.3" ry="7.7" fill="#1b110d" stroke="none"/>
+      <path d="M67 56Q72 47 79 54M49 66Q60 77 73 64" stroke-width="4.5"/>
+      <path d="M31 67L36 65M84 64L89 62" stroke="#f8620b" stroke-width="5"/>
+    </g>
+    <g transform="rotate(-10 56 32)">
+      <path d="M28 34L34 11Q36 2 44 5L54 9Q58 11 63 8L71 5Q79 2 82 11L87 34Z" fill="#ff7217"/>
+      <path d="M31 23Q63 30 85 23L88 36L29 37Z" fill="#78280e"/>
+      <path d="M6 22Q52 42 110 21C104 35 92 42 61 43C31 44 13 40 6 22Z" fill="#ff7217"/>
+      <path stroke="none" fill="#ffe4a9" d="M59 13L62 21L71 21L64 26L66 34L59 29L52 34L54 26L47 21L56 21Z"/>
+    </g>
+  </g>
+</svg>

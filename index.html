@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#100e0c">
   <title>Texas Burger Street Food | Pécsvárad – Étlap és rendelés</title>
   <meta name="description" content="Burgerek, gyros, lángos és hot dog Pécsváradon. Nézd meg az étlapot, állítsd össze a rendelésed, és hívj minket a +36 30 463 8560-as számon!">
-  <link rel="icon" href="bull.svg">
-  <link rel="preload" href="fonts/Anton400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="icon" href="cowboy.svg">
+  <link rel="preload" href="texas-burger.webp" as="image">
   <link rel="preload" href="hero.jpg" as="image">
   <link rel="stylesheet" href="site.css">
   <script defer src="menu.js"></script>
@@ -20,12 +20,12 @@
   <symbol id="cutlery" viewBox="0 0 24 24"><path d="m3.7 2 5.7 5.7M1.3 4.6l4.3 4.3c1.8 1.8 3.2 1.8 4.5.5s1.3-2.7-.5-4.5L6 1.3M10 10l11 11M3 21l8.8-8.8m2-2c-.8-3.6 3.6-7.5 8-8.2l-1 4.2-5.3 5.4Z"/></symbol>
   <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Zm4 2V6a4 4 0 0 1 8 0v3"/></symbol>
   <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
-  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 0 2.95 8.45L24 8.7l-7.2 5.5 2.6 8.7-7.4-5.1-7.4 5.1 2.6-8.7L0 8.7l9-.25Z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C14.3 8.6 15.4 9.7 24 12C15.4 14.3 14.3 15.4 12 24C9.7 15.4 8.6 14.3 0 12C8.6 9.7 9.7 8.6 12 0Z"/></symbol>
   <symbol id="scooter" viewBox="0 0 84 54"><g stroke="currentColor" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="41" r="8"/><circle cx="66" cy="41" r="8"/><path d="M9 39c0-11 7-17 19-17h11c3 0 4 4 1 6l-3 2v5h10c9-10 8-13 6-20l-3-9h-8m12 9 10 16M9 39h41q5-11 15-11 9 0 13 8M15 22l3-14h18l-3 14M3 13h8M1 20h8M27 29q-8 0-10 5M52 10l8-5h3v11h-8"/></g></symbol>
 </svg>
 <header>
  <div class="top wrap">
-  <a class="brand" href="#kezdolap" aria-label="Texas Burger – Kezdőlap"><img src="bull.svg" alt=""><span>TEXAS <b>BURGER</b></span><small>STREET FOOD</small></a>
+  <a class="brand" href="#kezdolap" aria-label="Texas Burger Street Food – Kezdőlap"><img class="cowboy" src="cowboy.svg" alt=""><img class="wordmark" src="texas-burger.webp" alt="Texas Burger Street Food"></a>
   <nav id="nav" aria-label="Főmenü">
    <a class="active" href="#kezdolap">Kezdőlap</a><a href="#etlap">Étlap</a><a href="#kiszallitas">Kiszállítás</a><a href="#kapcsolat">Kapcsolat</a>
   </nav>
@@ -41,7 +41,7 @@
   <img class="main-photo" src="hero.jpg" alt="Baconös burger olvadt cheddarral, friss zöldségekkel és pirított bucival" fetchpriority="high">
   <div class="lockup">
     <div class="location"><i></i><svg class="icon"><use href="#pin"/></svg>Pécsvárad<i></i></div>
-    <h1 aria-label="Texas Burger Street Food"><svg class="title" viewBox="0 0 500 326" aria-hidden="true"><text x="0" y="158" font-size="180" textLength="500" lengthAdjust="spacingAndGlyphs">TEXAS</text><text x="0" y="320" font-size="174" textLength="500" lengthAdjust="spacingAndGlyphs">BURGER</text></svg><span class="sub"><svg class="icon"><use href="#star"/></svg>Street Food<svg class="icon"><use href="#star"/></svg></span></h1>
+    <h1><img class="title" src="texas-burger.webp" alt="Texas Burger Street Food" width="1536" height="1024"></h1>
     <div class="hero-actions"><a class="btn" href="#etlap"><svg class="icon"><use href="#cutlery"/></svg>Étlap megtekintése</a><button type="button" class="btn outline order"><svg class="icon"><use href="#phone"/></svg>Rendelés</button></div>
   </div>
   <a class="stamp" href="#kiszallitas" aria-label="Házhoz szállítás 15 km-es körzetben">
@@ -73,7 +73,7 @@
  <div class="wrap">
   <div class="contact"><div><h2>Kapcsolat</h2><p><svg class="icon"><use href="#pin"/></svg>Személyes átvétel · Pécsvárad</p></div>
   <div class="links"><a class="btn" href="tel:+36304638560"><svg class="icon"><use href="#phone"/></svg>+36 30 463 8560</a><a class="btn outline" href="https://www.facebook.com/profile.php?id=61589563376154" target="_blank" rel="noopener"><svg class="icon"><use href="#fb"/></svg>Facebook</a></div></div>
-  <div class="copyright"><img src="bull.svg" alt=""> © Texas Burger Street Food · Pécsvárad</div>
+  <div class="copyright"><a href="#kezdolap" aria-label="Texas Burger – Kezdőlap"><img src="cowboy.svg" alt=""></a> © Texas Burger Street Food · Pécsvárad</div>
  </div>
 </footer>
 <button class="basket btn order" hidden><svg class="icon"><use href="#bag"/></svg><span aria-live="polite"></span></button>
