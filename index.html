@@ -9,8 +9,8 @@
   <link rel="icon" href="cowboy.svg">
   <link rel="preload" href="texas-burger.webp" as="image">
   <link rel="preload" href="hero.jpg" as="image">
-  <link rel="stylesheet" href="site.css">
-  <script defer src="menu.js"></script>
+  <link rel="stylesheet" href="site.css?v=delivery">
+  <script defer src="menu.js?v=delivery"></script>
 </head>
 <body id="kezdolap">
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -61,19 +61,70 @@
    <p class="note">A képek illusztrációk. Az aktuális árakról és az allergénekről telefonon érdeklődhetsz.</p>
   </div>
  </section>
- <section id="kiszallitas">
+ <section id="kiszallitas" aria-labelledby="delivery-title">
   <div class="wrap shipping">
-   <svg class="bike" aria-hidden="true"><use href="#scooter"/></svg>
-   <div><h2>Házhoz szállítás</h2><p>Pécsváradon és 15 km-es körzetében</p></div>
-   <div class="time"><svg class="icon"><use href="#clock"/></svg><div>Keddtől szombatig<strong>13:00 – 21:00</strong></div></div>
+   <div class="delivery-copy">
+    <svg class="route" viewBox="0 0 262 56" aria-hidden="true">
+     <use href="#pin" width="29" height="29" x="-4" y="13" class="icon"/>
+     <path class="trail" d="M25 35C50 13 113 20 101 40S57 29 99 17S157 44 185 29" pathLength="200"/>
+     <use href="#scooter" class="rider" x="190" y="4" width="72" height="47"/>
+    </svg>
+    <h2 id="delivery-title">Házhoz szállítás</h2>
+    <p>Pécsváradon és a város 15 km-es körzetében házhoz visszük a rendelésed.</p>
+    <p class="schedule"><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Keddtől szombatig <strong>13:00–21:00</strong></p>
+    <a class="btn call" href="tel:+36304638560"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>Rendelés telefonon</a>
+   </div>
+   <div class="takeout" aria-hidden="true">
+    <img src="takeaway.webp" loading="lazy" decoding="async" alt="" width="1536" height="1024">
+    <svg class="shine" viewBox="0 0 600 400">
+     <use href="#star" x="4" y="70" width="33" height="33"/>
+     <use href="#star" x="36" y="42" width="17" height="17"/>
+     <use href="#star" x="503" y="311" width="43" height="43"/>
+     <use href="#star" x="549" y="295" width="23" height="23"/>
+     <path d="M72 338l-30 20m45-4-16 29m-12-66-34 7" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+    <div class="radius"><b>15 km</b><span>körzetben</span></div>
+   </div>
   </div>
  </section>
 </main>
 <footer id="kapcsolat">
  <div class="wrap">
-  <div class="contact"><div><h2>Kapcsolat</h2><p><svg class="icon"><use href="#pin"/></svg>Személyes átvétel · Pécsvárad</p></div>
-  <div class="links"><a class="btn" href="tel:+36304638560"><svg class="icon"><use href="#phone"/></svg>+36 30 463 8560</a><a class="btn outline" href="https://www.facebook.com/profile.php?id=61589563376154" target="_blank" rel="noopener"><svg class="icon"><use href="#fb"/></svg>Facebook</a></div></div>
-  <div class="copyright"><a href="#kezdolap" aria-label="Texas Burger – Kezdőlap"><img src="cowboy.svg" alt=""></a> © Texas Burger Street Food · Pécsvárad</div>
+  <div class="footer-main">
+   <section class="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Kapcsolat</h2>
+    <p class="pickup"><svg class="icon" aria-hidden="true"><use href="#bag"/></svg>Személyes átvétel Pécsváradon</p>
+    <p>Inkább beugranál érte? Hívj minket, és megbeszéljük, hol és mikor veheted át a rendelésed.</p>
+    <div class="links">
+     <a class="btn" href="tel:+36304638560"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>+36 30 463 8560</a>
+     <a class="btn outline" href="https://www.facebook.com/profile.php?id=61589563376154" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
+    </div>
+   </section>
+   <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Gyakori kérdések</h2>
+    <details>
+     <summary>Hogyan tudok rendelni?</summary>
+     <p>Az <a href="#etlap">étlapon</a> a + gombbal gyűjtheted össze, mit kérsz. A „Rendelésem” gombbal ellenőrizheted a listát és az árakat. A rendelést telefonon add le, a lista nem jut el hozzánk automatikusan.</p>
+    </details>
+    <details>
+     <summary>Mennyibe kerül a kiszállítás?</summary>
+     <p>Mondd meg telefonon, milyen címre kéred az ételt, és egyeztetjük a szállítási díjat. Az étlapon összeállított rendelés végösszege csak az ételek és italok árát tartalmazza.</p>
+    </details>
+    <details>
+     <summary>Mikor érkezik meg a rendelésem?</summary>
+     <p>A várható érkezési időről rendeléskor tudsz érdeklődni. Keddtől szombatig 13 és 21 óra között szállítunk ki.</p>
+    </details>
+    <details>
+     <summary>Hol kérdezhetek az allergénekről?</summary>
+     <p>Rendelés előtt <a href="tel:+36304638560">hívj minket</a>, és mondd el, melyik étel érdekel, és milyen összetevőt szeretnél elkerülni.</p>
+    </details>
+   </section>
+  </div>
+  <div class="copyright">
+   <a href="#kezdolap" aria-label="Texas Burger – Kezdőlap"><img src="cowboy.svg" alt="" width="52" height="51"></a>
+   <span>© Texas Burger Street Food · Pécsvárad</span>
+   <a href="#kezdolap" class="to-top">Vissza a tetejére</a>
+  </div>
  </div>
 </footer>
 <button class="basket btn order" hidden><svg class="icon"><use href="#bag"/></svg><span aria-live="polite"></span></button>

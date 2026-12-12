@@ -66,11 +66,28 @@ function toggle(on){
 $('#toggle').onclick=()=>toggle(!nav.classList.contains('open'));
 document.addEventListener('click',e=>{if(!e.target.closest('#toggle'))toggle(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);$('#toggle').focus()}});
+const delivery=$('#kiszallitas');
+if('IntersectionObserver' in window){
+ const entrance=new IntersectionObserver(([entry])=>{
+  if(!entry.isIntersecting)return;
+  delivery.classList.add('arrived');
+  entrance.disconnect();
+ },{threshold:.18});
+ entrance.observe(delivery);
+}
 function activeLink(){
+ const line=$('header').offsetHeight+80;
  const bottom=window.scrollY+innerHeight>=document.documentElement.scrollHeight-4;
- const target=bottom?(location.hash==='#kiszallitas'?'#kiszallitas':'#kapcsolat'):$('#etlap').getBoundingClientRect().top<$('header').offsetHeight+70?'#etlap':'#kezdolap';
+ const deliveryTop=delivery.getBoundingClientRect().top;
+ const contactTop=$('#kapcsolat').getBoundingClientRect().top;
+ let target='#kezdolap';
+ if($('#etlap').getBoundingClientRect().top<=line)target='#etlap';
+ if(deliveryTop<=line || bottom)target='#kiszallitas';
+ const bothVisible=deliveryTop>=$('header').offsetHeight-3;
+ if(contactTop<=line || (bottom && !(bothVisible && location.hash==='#kiszallitas')))target='#kapcsolat';
  nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash===target));
 }
 window.addEventListener('scroll',activeLink,{passive:true});
 window.addEventListener('hashchange',activeLink);
+window.addEventListener('resize',activeLink);
 activeLink();
