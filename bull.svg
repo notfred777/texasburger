@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 66" fill="#ff771b">
+<defs><path id="half" fill-rule="evenodd" d="M81 13C75 12 70 13 65 16C47 17 26 -6 0 6C20 4 25 14 43 20C49 22 55 23 62 22L65 26Q55 22 47 25Q53 35 66 31L67 37L74 50Q68 56 74 61Q76 63 81 63ZM67 20L72 22L76 30L73 22ZM68 32L74 35L75 38L71 37ZM74 54Q72 57 78 59L77 55ZM72 40L77 52L75 44Z"/></defs><use href="#half"/><use href="#half" transform="translate(160) scale(-1 1)"/></svg>
